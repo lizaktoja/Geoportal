@@ -1,0 +1,355 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		9F304ECF868F9F381E0BB107 /* GeoportalOfflineApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7752EA287570362E012F2DC4 /* GeoportalOfflineApp.swift */; };
+		00CD746B9FB7599567D059DF /* WMS.swift in Sources */ = {isa = PBXBuildFile; fileRef = 71ADA9432F5D64DC1F12B933 /* WMS.swift */; };
+		EC3970134DFD820A4443FFE1 /* OfflineStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0B70C8FF6D7600C4FDBF3070 /* OfflineStore.swift */; };
+		62ADFAF7EDC910F8379C61C6 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A4C8F32E95A9FD25E99B0F8 /* ContentView.swift */; };
+		20B12894781682C1453F75C8 /* GeoportalOfflineTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2FDF6E7BB578D4C593CBE08 /* GeoportalOfflineTests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		431387EB7262E1CFC79B125E /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 4DC844ABCCFC0D132D087C1C /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 299779D61F7384D22E5DC156;
+			remoteInfo = GeoportalOffline;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		7752EA287570362E012F2DC4 /* GeoportalOfflineApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GeoportalOfflineApp.swift; sourceTree = "<group>"; };
+		71ADA9432F5D64DC1F12B933 /* WMS.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WMS.swift; sourceTree = "<group>"; };
+		0B70C8FF6D7600C4FDBF3070 /* OfflineStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OfflineStore.swift; sourceTree = "<group>"; };
+		1A4C8F32E95A9FD25E99B0F8 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		B2FDF6E7BB578D4C593CBE08 /* GeoportalOfflineTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GeoportalOfflineTests.swift; sourceTree = "<group>"; };
+		E529A9CEA4A728EB9C5828B1 /* GeoportalOffline.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = GeoportalOffline.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		FC9FDF084E290F26A270390D /* GeoportalOfflineTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = GeoportalOfflineTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		7BCCCE497AA012DCD2E0EAF8 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		9E73AAB214B871557BB23EC8 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		B19911C44BD755AB4F173858 = {
+			isa = PBXGroup;
+			children = (
+				107135D82C0898ACC5295C33 /* GeoportalOffline */,
+				82A46DA6AB869A77C4DFC30A /* GeoportalOfflineTests */,
+				3936A56E033FE156B0D38F79 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		107135D82C0898ACC5295C33 /* GeoportalOffline */ = {
+			isa = PBXGroup;
+			children = (
+				7752EA287570362E012F2DC4 /* GeoportalOfflineApp.swift */,
+				71ADA9432F5D64DC1F12B933 /* WMS.swift */,
+				0B70C8FF6D7600C4FDBF3070 /* OfflineStore.swift */,
+				1A4C8F32E95A9FD25E99B0F8 /* ContentView.swift */,
+			);
+			path = GeoportalOffline;
+			sourceTree = "<group>";
+		};
+		82A46DA6AB869A77C4DFC30A /* GeoportalOfflineTests */ = {
+			isa = PBXGroup;
+			children = (
+				B2FDF6E7BB578D4C593CBE08 /* GeoportalOfflineTests.swift */,
+			);
+			path = GeoportalOfflineTests;
+			sourceTree = "<group>";
+		};
+		3936A56E033FE156B0D38F79 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				E529A9CEA4A728EB9C5828B1 /* GeoportalOffline.app */,
+				FC9FDF084E290F26A270390D /* GeoportalOfflineTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		299779D61F7384D22E5DC156 /* GeoportalOffline */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 4132F69B986A244D2B8DB735 /* Build configuration list for PBXNativeTarget "GeoportalOffline" */;
+			buildPhases = (
+				6634E4E6CF27A4DB3739CFE3 /* Sources */,
+				7BCCCE497AA012DCD2E0EAF8 /* Frameworks */,
+				50054D6B1C75A22C3200B9AF /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = GeoportalOffline;
+			productName = GeoportalOffline;
+			productReference = E529A9CEA4A728EB9C5828B1 /* GeoportalOffline.app */;
+			productType = "com.apple.product-type.application";
+		};
+		E36044663A9C3994A18A1B9D /* GeoportalOfflineTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 4CD24A629B374BC9F9053712 /* Build configuration list for PBXNativeTarget "GeoportalOfflineTests" */;
+			buildPhases = (
+				4159C13C47CFE4C897BAE595 /* Sources */,
+				9E73AAB214B871557BB23EC8 /* Frameworks */,
+				E3DADDEB842F70DB3523030C /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				2254342BECCEAFBD04538E0A /* PBXTargetDependency */,
+			);
+			name = GeoportalOfflineTests;
+			productName = GeoportalOfflineTests;
+			productReference = FC9FDF084E290F26A270390D /* GeoportalOfflineTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		4DC844ABCCFC0D132D087C1C /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					299779D61F7384D22E5DC156 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+					E36044663A9C3994A18A1B9D = {
+						CreatedOnToolsVersion = 15.0;
+						TestTargetID = 299779D61F7384D22E5DC156;
+					};
+				};
+			};
+			buildConfigurationList = 2D6CADEF21B99EA5E890ABE8 /* Build configuration list for PBXProject "GeoportalOffline" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = B19911C44BD755AB4F173858;
+			productRefGroup = 3936A56E033FE156B0D38F79 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				299779D61F7384D22E5DC156 /* GeoportalOffline */,
+				E36044663A9C3994A18A1B9D /* GeoportalOfflineTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		50054D6B1C75A22C3200B9AF /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E3DADDEB842F70DB3523030C /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		6634E4E6CF27A4DB3739CFE3 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9F304ECF868F9F381E0BB107 /* GeoportalOfflineApp.swift in Sources */,
+				00CD746B9FB7599567D059DF /* WMS.swift in Sources */,
+				EC3970134DFD820A4443FFE1 /* OfflineStore.swift in Sources */,
+				62ADFAF7EDC910F8379C61C6 /* ContentView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4159C13C47CFE4C897BAE595 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				20B12894781682C1453F75C8 /* GeoportalOfflineTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		2254342BECCEAFBD04538E0A /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 299779D61F7384D22E5DC156 /* GeoportalOffline */;
+			targetProxy = 431387EB7262E1CFC79B125E /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		FA9139DD8B03E3F922556BF8 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				GCC_NO_COMMON_BLOCKS = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				ENABLE_TESTABILITY = YES;
+			};
+			name = Debug;
+		};
+		FFE2104CCFAB79205AC64460 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				GCC_NO_COMMON_BLOCKS = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+				ENABLE_NS_ASSERTIONS = NO;
+			};
+			name = Release;
+		};
+		72FB3ED29B4639D83EC5DB14 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "Pokazanie Twojej pozycji na mapie";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.GeoportalOffline;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		191734982F22ABEBB64A1AE0 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "Pokazanie Twojej pozycji na mapie";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.GeoportalOffline;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		18DD84BD9CB0FC4121F0B63D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.GeoportalOfflineTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/GeoportalOffline.app/GeoportalOffline";
+			};
+			name = Debug;
+		};
+		39A39F1E9BD547B825B5F86A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.GeoportalOfflineTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/GeoportalOffline.app/GeoportalOffline";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		2D6CADEF21B99EA5E890ABE8 /* Build configuration list for PBXProject "GeoportalOffline" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FA9139DD8B03E3F922556BF8 /* Debug */,
+				FFE2104CCFAB79205AC64460 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		4132F69B986A244D2B8DB735 /* Build configuration list for PBXNativeTarget "GeoportalOffline" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				72FB3ED29B4639D83EC5DB14 /* Debug */,
+				191734982F22ABEBB64A1AE0 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		4CD24A629B374BC9F9053712 /* Build configuration list for PBXNativeTarget "GeoportalOfflineTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				18DD84BD9CB0FC4121F0B63D /* Debug */,
+				39A39F1E9BD547B825B5F86A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 4DC844ABCCFC0D132D087C1C /* Project object */;
+}
